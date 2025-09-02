@@ -1,0 +1,80 @@
+42                                  → ANSWER: 42.000
+3 3 +                               → ANSWER: 6.000
+1 2 3 + +                           → ANSWER: 6.000
+5 6 7 + -                           → ANSWER: -8.000
+0 5 /                               → ANSWER: 0.000
+1 5 / 0 -                           → ANSWER: 0.200
+4 0 /                               → ERROR: Numerical argument out of domain
+9 0 %                               → ERROR: Numerical argument out of domain
+0 9 %                               → ANSWER: 0.000
+100 10 /                            → ANSWER: 10.000
+100 0 %                             → ERROR: Numerical argument out of domain
+2 3 5 * +                           → ANSWER: 17.000
+8 2 / 3 *                           → ANSWER: 12.000
+10 4 3 ^ +                          → ANSWER: 74.000
+2 3 ^                               → ANSWER: 8.000
+0 1 ^                               → ANSWER: 0.000
+1 0 ^                               → ANSWER: 1.000
+-2 3 ^                              → ANSWER: -8.000
+-2 2 ^                              → ANSWER: 4.000
+2 -2 ^                              → ANSWER: 0.250
+-1 -1 ^                             → ANSWER: -1.000
+0 -3 ^                              → ERROR: Numerical result out of range
+5 1 ^                               → ANSWER: 5.000
+0 0 ^                               → ERROR: Numerical argument out of domain
+10 2 %                              → ANSWER: 0.000
+100 3 %                             → ANSWER: 1.000
+3 4 5 * +                           → ANSWER: 23.000
+6 7 2 + *                           → ANSWER: 54.000
+7 3 2 ^ +                           → ANSWER: 16.000
+9 9 9 * +                           → ANSWER: 90.000
+0.5 0.5 +                           → ANSWER: 1.000
+0.5 0.5 *                           → ANSWER: 0.250
+1e-3 1e3 *                          → ANSWER: 1.000
+1e200 1e200 *                       → ANSWER: inf
+1e-200 1e200 *                      → ANSWER: 1.000
+1e200 1e-200 *                      → ANSWER: 1.000
+7 ln                                → ANSWER: 1.946
+0 ln                                → ERROR: Numerical argument out of domain
+1 ln                                → ANSWER: 0.000
+10 log                              → ANSWER: 2.303
+0 log                               → ERROR: Numerical argument out of domain
+-1 sqrt                             → ERROR: Numerical argument out of domain
+4 sqrt                              → ANSWER: 2.000
+16 sqrt                             → ANSWER: 4.000
+0 sin                               → ANSWER: 0.000
+0 cos                               → ANSWER: 1.000
+0 tan                               → ANSWER: 0.000
+pi sin                              → ANSWER: 0.000
+pi cos                              → ANSWER: -1.000
+pi tan                              → ANSWER: -0.000
+1 exp                               → ANSWER: 2.718
+foo                                 → ERROR: Numerical result out of range
+1 foo                               → ERROR: Numerical result out of range
+foo 1 +                             → ERROR: Numerical result out of range
+1 2 foo +                           → ERROR: Invalid argument
+@ 1 +                               → ERROR: Numerical result out of range
+1 2 3 4                             → ERROR: Directory not empty
+1 1                                 → ERROR: Directory not empty
+2 2                                 → ERROR: Directory not empty
+3 3                                 → ERROR: Directory not empty
+4 4                                 → ERROR: Directory not empty
+1 2 3                               → ERROR: Directory not empty
+1 2 3 4                             → ERROR: Directory not empty
+1 2 3 4 +                           → ERROR: Directory not empty
+1 2 + 3 4 +                         → ERROR: Directory not empty
+1 2 + 3 4 + *                       → ANSWER: 21.000
+1 dup                               → ERROR: Numerical result out of range
+swap 1 2                            → ERROR: Numerical result out of range
+push 1                              → ERROR: Numerical result out of range
+pop 1                               → ERROR: Numerical result out of range
+1e308 2e308 *                       → ANSWER: inf
+1e-308 2e308 *                      → ANSWER: inf
+1e308 -1 ^                          → ANSWER: 0.000
+-0.0 0 ==                           → ERROR: Invalid argument
+3.1415 sin                          → ANSWER: 0.000
+90 tan                              → ANSWER: -1.995
+45 cos                              → ANSWER: 0.525
+45 sin                              → ANSWER: 0.851
+45 tan                              → ANSWER: 1.620
+9 9 +                               → ANSWER: 18.000

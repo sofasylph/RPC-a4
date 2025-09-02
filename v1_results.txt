@@ -1,0 +1,104 @@
+5 1 +                         → ANSWER: 6.000
+nan 1 +                       → ERROR: Numerical result out of range
+3 cos                         → ERROR: Numerical result out of range
+1e308 2 *                     → ANSWER: inf
+3 4 + 2 * 7 /                 → ANSWER: 2.000
+foo bar *                     → ERROR: Numerical result out of range
+0 2 ^                         → ANSWER: 0.000
+-1 ln                         → ERROR: Numerical result out of range
+3 4                           → ERROR: invalid expression
+pi 2 *                        → ANSWER: 6.283
+2 3 ^                         → ANSWER: 8.000
+21 !                          → ERROR: Numerical result out of range
+3 4 5 + *                     → ANSWER: 27.000
+100 !                         → ERROR: Numerical result out of range
+4 5 + 6 * 7 /                 → ANSWER: 7.714
+1 inf -                       → ERROR: Numerical result out of range
+2 -3 pow                      → ERROR: Invalid argument
+8 0 /                         → ERROR: Invalid argument
+3 4 + sin                     → ERROR: Numerical result out of range
+-1 !                          → ERROR: Numerical result out of range
+3.5 2 /                       → ANSWER: 1.750
+180 sin                       → ERROR: Numerical result out of range
+1 0 ln                        → ERROR: Invalid argument
+3 4 *                         → ANSWER: 12.000
+a b +                         → ERROR: Numerical result out of range
+1.234e2 2.5e-1 *              → ANSWER: 30.850
+0 0 pow                       → ERROR: Invalid argument
+2 0 ^                         → ANSWER: 1.000
+-1 2 pow                      → ERROR: Invalid argument
+3 4 5 * +                     → ANSWER: 23.000
+90 tan                        → ERROR: Numerical result out of range
+5 0 pow                       → ERROR: Invalid argument
+20 !                          → ERROR: Numerical result out of range
+1 0 log                       → ERROR: Invalid argument
+e 1 +                         → ANSWER: 3.718
+2 sin                         → ERROR: Numerical result out of range
+2 3 *                         → ANSWER: 6.000
+3 4 +                         → ANSWER: 7.000
+3.14159265359 sin             → ERROR: Numerical result out of range
+inf 1 +                       → ERROR: Numerical result out of range
+1 < eof                       → ERROR: Numerical result out of range
+3 4 +                         → ANSWER: 7.000
+10 5 /                        → ANSWER: 2.000
+2 sin                         → ERROR: Numerical result out of range
+90 sin                        → ERROR: Numerical result out of range
+180 sin                       → ERROR: Numerical result out of range
+2 cos                         → ERROR: Numerical result out of range
+1 0 /                         → ERROR: Invalid argument
+2 3 ^                         → ANSWER: 8.000
+0 0 pow                       → ERROR: Invalid argument
+-1 ln                         → ERROR: Numerical result out of range
+1 ln                          → ERROR: Numerical result out of range
+-1 !                          → ERROR: Numerical result out of range
+5 !                           → ERROR: Numerical result out of range
+20 !                          → ERROR: Numerical result out of range
+21 !                          → ERROR: Numerical result out of range
+100 !                         → ERROR: Numerical result out of range
+5 3 %                         → ANSWER: 2.000
+5 0 %                         → ERROR: Invalid argument
+2 3 4 + *                     → ANSWER: 14.000
+3 4 5 * +                     → ANSWER: 23.000
+pi 2 *                        → ANSWER: 6.283
+e 2 ^                         → ANSWER: 7.389
+1.5 2.5 +                     → ANSWER: 4.000
+1.234e2 2e-1 *                → ANSWER: 24.680
+nan 1 +                       → ERROR: Numerical result out of range
+inf 1 +                       → ERROR: Numerical result out of range
+1 inf -                       → ERROR: Numerical result out of range
+sqrt 9                        → ERROR: invalid expression
+9 sqrt                        → ERROR: Numerical result out of range
+sqrt -1                       → ERROR: invalid expression
+3 4 + sin                     → ERROR: Numerical result out of range
+2 sin cos                     → ERROR: Invalid argument
+1 2 + 3 *                     → ANSWER: 9.000
+3 4 5 + *                     → ANSWER: 27.000
+a b +                         → ERROR: Numerical result out of range
+3 4                           → ERROR: invalid expression
+2 3 pow                       → ERROR: Invalid argument
+2 3 ^                         → ANSWER: 8.000
+1 2 + +                       → ERROR: Numerical result out of range
++ 1 1                         → ERROR: Numerical result out of range
+0 2 ^                         → ANSWER: 0.000
+2 0 ^                         → ANSWER: 1.000
+-3 4 *                        → ANSWER: -12.000
+-3 -4 ^                       → ANSWER: 0.012
+0 -1 ^                        → ERROR: Numerical result out of range
+-1 0 ^                        → ANSWER: 1.000
+0 1 %                         → ANSWER: 0.000
+10 3 /                        → ANSWER: 3.333
+10 3 %                        → ANSWER: 1.000
+1e308 1e308 *                 → ANSWER: inf
+2e-308 2e-308 /               → ERROR: Numerical result out of range
+1e-324 1e-324 *               → ERROR: Numerical result out of range
+3 0 4 + /                     → ANSWER: 0.750
+3 0 / 4 +                     → ERROR: Numerical result out of range
+0 1 e *                       → ERROR: invalid expression
+pi cos                        → ERROR: Numerical result out of range
+45 tan                        → ERROR: Numerical result out of range
+45 sin                        → ERROR: Numerical result out of range
+45 cos                        → ERROR: Numerical result out of range
+1 2 3                         → ERROR: invalid expression
+3 5 + 2 4 * ^                 → ANSWER: 16777216.000
+3 5 -4 * +                    → ANSWER: -17.000
+10 3 / 2 *                    → ANSWER: 6.667
